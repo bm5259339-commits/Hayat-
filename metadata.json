@@ -1,0 +1,10 @@
+{
+  "name": "HAYAT — Personal Android AI Assistant & NEON Build Kit",
+  "description": "Local-edge bilingual Hindi and English Android AI assistant with on-device AES-256-GCM encrypted memory vault, creator recognition, phone automation, private timestamped journal, and NEON AI Build Kit.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
